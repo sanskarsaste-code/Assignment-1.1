@@ -15,8 +15,10 @@ By the help of this project it is possible to connect them to each others with a
 - Agile Board
 - HTML
 - Python
+- CSS
+- Java
 
 
 ##Branching Strategy
 - main: stable code
-- feature branches: indivisual festures
+- feature branches: Update
